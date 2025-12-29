@@ -1,0 +1,151 @@
+.banderas {
+  width: 1100px;
+  height: 600px;
+  border: 2px solid #cfc2c0;
+  border-bottom: white;
+  border-right: white;
+}
+
+section {
+  display: grid;
+  /* Crea 3 columnas de igual tamaño (1 fracción cada una) */
+  grid-template-columns: repeat(3, 2fr);
+  /* (Opcional) Espacio entre los elementos */
+  gap: 20px;
+  background-color: #f2f0f0;
+  background-image: linear-gradient(to right, #f2f0f0 5%, white 10%);
+}
+
+.colombia {
+  width: 300px;
+  height: 200px;
+  border: 2px solid black;
+  margin: 20px;
+  background-color: red;
+  background-image: linear-gradient(
+    to bottom,
+    yellow 33%,
+    blue 33% 66%,
+    red 66%
+  );
+}
+
+.francia {
+  width: 300px;
+  height: 200px;
+  border: 2px solid black;
+  margin: 20px;
+  background-color: red;
+  background-image: linear-gradient(to right, red 33%, white 33% 66%, blue 66%);
+}
+
+.italia {
+  width: 300px;
+  height: 200px;
+  border: 2px solid black;
+  margin: 20px;
+  background-color: red;
+  background-image: linear-gradient(
+    to right,
+    green 33%,
+    white 33% 66%,
+    red 66%
+  );
+}
+
+.alemania {
+  color: white;
+  width: 300px;
+  height: 200px;
+  border: 2px solid black;
+  margin: 20px;
+  background-color: red;
+  background-image: linear-gradient(
+    to bottom,
+    black 33%,
+    red 33% 66%,
+    yellow 66%
+  );
+}
+
+.españita {
+  width: 300px;
+  height: 200px;
+  border: 2px solid black;
+  margin: 20px;
+  background-color: red;
+  background-image: linear-gradient(
+    to bottom,
+    red 25%,
+    yellow 25% 75%,
+    red 75%
+  );
+}
+
+.polonia {
+  width: 300px;
+  height: 200px;
+  border: 2px solid black;
+  margin: 20px;
+  background-color: red;
+  background-image: linear-gradient(to bottom, white 50%, red 50%);
+}
+.myHeader {
+  width: 640px;
+  height: 180px;
+  border: 1px solid #e3dddc;
+  border-radius: 5px;
+}
+
+h2 {
+  width: 600px;
+  height: 145px;
+  border: 5px solid black;
+  margin: 10px;
+  padding-left: 10px;
+  border-radius: 10px;
+  line-height: 150px;
+  color: white;
+  background-color: #1f89b8;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  font-size: 30px;
+  background-image: url(../img/balloons.jpg);
+  background-repeat: no-repeat;
+  background-position: 100% 0%;
+}
+
+h2 span {
+  background-color: rgba(0, 0, 0, 0.5);
+  width: 900px;
+  padding-right: 200px;
+  padding-top: 5px;
+  padding-bottom: 5px;
+}
+
+.myHeader2 {
+  width: 575px;
+  height: 200px;
+  border: 2px solid #e3dddc;
+  box-sizing: border-box;
+  border-radius: 5px;
+  padding: 2px;
+}
+.myHeader2 h3 {
+  margin: 0;
+  width: 565px;
+  height: 190px;
+  border: 5px solid#3DD1D1;
+  box-sizing: border-box;
+  border-radius: 30px 0px;
+  background-image: url(../img/star.png), url(../img/star.png),
+    url(../img/star.png), url(../img/star.png);
+  background-position: 10px 50%, 500px 20%, 500px 50%, 500px 80%;
+  background-repeat: no-repeat;
+  background-size: 50px;
+  font-family: sans-serif;
+  text-align: center;
+  padding-top: 30px;
+  font-size: 50px;
+  padding-left: 140px;
+  padding-right: 140px;
+}
